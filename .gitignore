@@ -1,0 +1,11 @@
+node_modules/
+dist/
+scratch/
+.tgcloud/
+bot/node_modules/
+bot/.tgcloud/
+*.tmp
+*.log
+.env
+dashboard/
+bot/Text Document.txt
